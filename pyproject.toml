@@ -1,0 +1,10 @@
+[project]
+name = "repl-nix-workspace"
+version = "0.1.0"
+description = "Add your description here"
+requires-python = ">=3.11"
+dependencies = [
+    "deep-translator>=1.11.4",
+    "googletrans>=4.0.2",
+    "requests>=2.32.5",
+]
